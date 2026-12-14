@@ -1,0 +1,151 @@
+@charset "utf-8";
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #F5F0EA;
+}
+
+/* ヘッダー */
+#hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* 1440/48=0.0333 */
+    padding: 0 3.33%;
+    position: absolute;
+    width: 100%;
+    top: 34px;
+    z-index: 99999;
+}
+
+.logo {
+    width: 100px;
+}
+
+.hdr_nav ul {
+    display: flex;
+    gap: 40px;
+}
+
+.hdr_nav a {
+    color: #3F6986;
+    font-family: "Noto Serif JP", serif;
+    font-weight: 600;
+    line-height: 1.43;
+    letter-spacing: 0.18em;
+}
+
+/* TOPセクション間の余白 */
+.wrapper {
+    margin: 0 auto 160px;
+}
+
+/* TOP見出し */
+h2 {
+    color: #3F6986;
+    text-align: center;
+}
+
+.h2-heading-sub {
+    font-family: "Noto Serif JP", serif;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+}
+
+.h2-heading {
+    font-family: "Playwrite US Modern", cursive;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: 0.01em;
+}
+
+/* ボタン */
+.btn-to-detail {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    margin: 64px auto;
+    font-family: "Noto Serif JP", serif;
+    background: #AC976A;
+    color: #FFFCF8;
+    border: none;
+    height: 48px;
+    width: 200px;
+    padding: 8px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.42;
+    letter-spacing: 0.08em;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* フッター */
+.ftr_container {
+    width: 100%;
+    background-color: #768C9B;
+    padding-block: 24px 40px;
+}
+
+.ftr_thread {
+    width: 100%;
+}
+
+.ftr_logo {
+    display: block;
+    width: 17.3%;
+    color: #FFFAF3;
+    margin-inline: auto;
+    margin-block: 40px 48px;
+}
+
+.ftr_nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.ftr_nav a {
+    color: #FFFAF3;
+    font-family: "Noto Serif JP", serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.43;
+    letter-spacing: 0.18em;
+}
+
+.copy-right {
+    color: #FFFAF3;
+    font-family: "Noto Serif JP", serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0.05em;
+    text-align: center;
+    margin-top: 120px;
+}
+
+.to-top {
+    position: fixed;
+    right: 48px;
+    bottom: 48px;
+    z-index: 100;
+}
+
+.to-top-btn {
+    position: absolute;
+    width: 92px;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+}
+
+.to-top-txt {
+    width: 150px;
+}

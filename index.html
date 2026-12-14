@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>knot. Portforio Site</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Playwrite+US+Modern:wght@100..400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header id="hdr">
+        <h1 class="logo">
+            <img src="./images/hdr_logo.svg" alt="knot.">
+        </h1>
+
+        <nav class="hdr_nav">
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Skills">Skills</a></li>
+                <li><a href="#Works">Works</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- <div class="hamburger">
+            <span></span>
+        </div>
+        <nav class="header_nav_sp">
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Skills">Skills</a></li>
+                <li><a href="#Works">Works</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+        </nav> -->
+    </header>
+
+    <main>
+        <img class="scroll-thread" src="./images/scroll-thread_pc.svg" alt="">
+        <!-- メインビジュアル -->
+        <div class="main-visual">
+            <img class="mv_thread" src="./images/mv_thread_pc.svg" alt="メインビジュアル背景の糸">
+                
+            <div class="mv_copy">
+                <img class="mv_logo" src="./images/mv_logo.svg" alt="メインビジュアルのロゴ">
+                <img class="catch-copy" src="./images/mv_copy.svg" alt="キャッチコピー">
+            </div>
+        </div>
+
+        <!-- コンセプト -->
+        <section class="concept wrapper" id="Concept">
+            <div class="concept_container">
+                <h2 class="h2-heading-sub">想い</h2>
+                <h2 class="h2-heading">Concept</h2>
+
+                <div class="concept_contents">
+                    <p class="concept_main">
+                        ほどいて、<br>
+                        紡いで、<br>
+                        結ぶ。
+                    </p>
+                    
+                    <img class="concept_img" src="./images/concept_pc.png" alt="Concept毛糸玉ビジュアル">
+                
+                    <p class="concept_sub">
+                        まだ輪郭のない想いや目的を<br>
+                        丁寧に読み解き、対話を重ねながら、<br>
+                        本当に伝えたいことを<br>
+                        デザインへと紡いでいく。<br>
+                        <br>
+                        一つひとつの想いを大切に、<br>
+                        デザインを通して<br>
+                        人と人、想いとその先にある未来を結ぶ、<br>
+                        そんな存在でありたいと考えています。
+                    </p>
+
+                    <a href="下層ページのリンク" class="btn-to-detail">詳細を見る</a>
+                </div>
+            </div>
+        </section>
+            
+        <!-- 自分のこと -->
+        <section class="about wrapper" id="About">
+            <div class="about_container"> 
+                <h2 class="h2-heading-sub">わたしのこと</h2>
+                <h2 class="h2-heading">About</h2>
+
+                <div class="about_contents">
+                    <img class="about-img_pc" src="./images/about_pc.png" alt="About自画像イラスト">
+                    
+                    <div class="about_txt">
+                        <div class="name">
+                            <p class="about-name">山口 祥子</p>
+                            <p class="about-furigana">Yamaguchi Sachiko</p>
+                        </div>
+
+                        <p class="about-txt-main">
+                            前職ではホテルコンシェルジュとして、<br class="pc-br">
+                            お客様一人ひとりのご要望に耳を傾け、<br class="pc-br">
+                            状況に合わせたご提案を心がけてきました。<br class="pc-br">
+                            <br>
+                            その経験を活かし、<br class="pc-br">
+                            「対話の中で意図や目的をくみ取り、その想いをとりこぼさずにデザインとして形にできる」、<br class="pc-br">
+                            そんなWebデザイナーを目指して、<br class="pc-br">
+                            現在活動しています。
+                        </p>
+
+                        <a href="下層ページのリンク" class="btn-to-detail">詳細を見る</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- スキル -->
+        <section class="skills wrapper" id="Skills">
+        <div class="skills_container"> 
+                <h2 class="h2-heading-sub">わたしにできること</h2>
+                <h2 class="h2-heading">Skills</h2>
+
+                <ul class="skills_contents">
+                <li class="skills-box">
+                    <div class="skills_category">
+                        <h3 class="h3-heading">Design</h3>
+                        <h3 class="h3-sub">デザイン</h3>
+                    </div>
+
+                    <img class="design_icon" src="./images/design_icon.svg" alt="デザインアイコン">
+                    <!-- w 773pxからずれる -->
+                    <p>目的やターゲットに合わせた情報設計から、ワイヤーフレーム・デザインカンプの制作まで対応しています。伝えたい想いや意図を丁寧に読み解き、配色や文字組み、余白のバランスを考えながら、伝わるデザインを目指しています。</p>
+
+                    <div class="skills_icons">
+                        <img src="./images/ai_icon.svg" alt="イラレアイコン">
+                        <img src="./images/ps_icon.svg" alt="フォトショアイコン">
+                        <img src="./images/figma_icon.svg" alt="フィグマアイコン">
+                    </div>
+                </li>
+                
+                <li class="skills-box">
+                    <div class="skills_category">
+                        <h3 class="h3-heading">Coding</h3>
+                        <h3 class="h3-sub">コーディング</h3>
+                    </div>
+
+                    <img class="design_icon" src="./images/cording_icon.svg" alt="コーディングアイコン">
+                    
+                    <p>HTML・CSSを用いたWebページの実装や、レスポンシブ対応が可能です。JavaScriptを用いたメニューの開閉やスライダーなどの動きも実装し、デザインの再現性と使いやすさを意識して制作しています。</p>
+
+                    <div class="skills_icons">
+                        <img src="./images/html_icon.svg" alt="htmlアイコン">
+                        <img src="./images/css_icon.svg" alt="cssアイコン">
+                        <img src="./images/js_icon.svg" alt="jsアイコン">
+                    </div>
+                </li>
+                </ul>    
+                <a href="下層ページのリンク" class="btn-to-detail">詳細を見る</a>
+            </div>  
+        </section>
+
+        <!-- 作品集 -->
+        <section class="works wrapper" id="Works">
+            <div class="works_container">
+                <h2 class="h2-heading-sub">つくったもの</h2>
+                <h2 class="h2-heading">Works</h2>
+                
+                <div class="works_contents">
+                    <div class="works-top-slide">
+                        <img src="./images/top-works01.png" alt="トップ作品01">
+                        <!-- <img src="./images/top-works02.png" alt="トップ作品02">
+                        <img src="./images/top-works03.png" alt="トップ作品03">
+                        <img src="./images/top-works04.png" alt="トップ作品04">
+                        <img src="./images/top-works05.png" alt="トップ作品05">
+                        <img src="./images/top-works06.png" alt="トップ作品06">
+                        <img src="./images/top-works07.png" alt="トップ作品07">
+                        <img src="./images/top-works08.png" alt="トップ作品08"> -->
+                    </div>
+
+                    <!-- ホバー時矢印の色変えたい -->
+                    <div class="works-slide-btn">
+                        <img class="slide_arrow" src="./images/left_pc.svg" alt="左矢印">
+                        <div class="works-number">
+                            <p class="top-number">01</p>
+                            <img class="slash" src="./images/works-slide-slash.svg" alt="/">
+                            <p class="bottom-number">08</p>
+                        </div>
+                        <img class="slide_arrow" src="./images/right_pc.svg" alt="右矢印">
+                    </div>
+
+                    <a href="下層ページのリンク" class="btn-to-detail">全ての作品を見る</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- コンタクト -->
+        <section class="contact wrapper" id="Contact">
+            <div class="contact_container">
+                <h2 class="h2-heading-sub">お問い合わせ</h2>
+                <h2 class="h2-heading">Contact</h2>
+                <p>お仕事のご相談やご質問など、お気軽にお問い合わせください。</p>
+
+                <div class="contact_contents">
+                    <form action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSfxvoQ2Uh_f7_jCuinTEYXQNWRbeueSp4IGHzmFTxVtV0rpMg/formResponse"
+                        method="post"
+                        class="c-form">
+                        <div class="contact_name">
+                            <label class="c-form__label" for="field-name">お名前</label>
+                            <input  
+                                    name="entry.1949400751"
+                                    class="c-form__input"
+                                    id="field-name"
+                                    placeholder="例）山田花子"
+                                    type="text"
+                                    required="required"
+                                />
+                            <label class="c-form__label" for="field-furigana">ふりがな</label>
+                            <input
+                                name="entry.168629365"
+                                class="c-form__input"
+                                id="field-furigana"
+                                placeholder="例）やまだはなこ"
+                                type="text"
+                                required="required"
+                            />
+                            </div>
+                        <div class="c-form__item">
+                            <label class="c-form__label" for="field-mail">メールアドレス</label>
+                            <input
+                                name="entry.1202461340"
+                                class="c-form__input"
+                                id="field-mail"
+                                placeholder="例）knot.design@example.com"
+                                type="email"
+                                required="required"
+                            />
+                        </div>
+                        <div class="c-form__item">
+                            <label class="c-form__label" for="field-category">お問い合わせ内容</label>
+                            <select
+                                id="field-category"  
+                                name="entry.1098380847"
+                                class="c-form__input"
+                                required>
+                                <option value="" disabled selected>選択してください</option>
+                                <option value="お仕事のご依頼">お仕事のご依頼</option>
+                                <option value="ご相談">ご相談</option>
+                                <option value="ご質問">ご質問</option>
+                                <option value="その他">その他</option>
+                            </select>
+                        </div>
+                        <div class="c-form__item">
+                            <label class="c-form__label" for="field-message">お問い合わせ本文</label>
+                            <textarea
+                                name="entry.1470229532"
+                                class="c-form__input"
+                                id="field-message"
+                                placeholder="お問い合わせの詳細をご記入ください"
+                                required
+                            ></textarea>
+                        </div>
+                        <button class="btn-to-detail" type="submit">送信する</button>
+                    </form>
+
+                <!-- thanksページ
+                    <form
+                        action="https://docs.google.com/forms/u/1/d/e/1FAIpQLSe00eJN0CWayVTtmGW0ONrc6MT8bA5no3F9iHgbGwaOm18KRw/formResponse"
+                        method="POST"
+                        target="hidden_iframe"
+                        onsubmit="submitted=true;"
+                        class="c-form"
+                    >
+
+                    <script type="text/javascript">
+                        let submitted = false;
+                    </script>
+                    <iframe
+                        name="hidden_iframe"
+                        id="hidden_iframe"
+                        style="display: none"
+                        onload="if(submitted){window.location='THANKSページのURL';}"
+                    ></iframe> -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="ftr_container">
+            <img class="ftr_thread" src="./images/ftr_thread_pc.svg" alt="フッター背景の糸">
+            <img class="ftr_logo" src="./images/ftr_logo.svg" alt="フッターロゴ">
+            <nav class="ftr_nav">
+                <ul>
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Skills">Skills</a></li>
+                    <li><a href="#Works">Works</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </nav>
+            <p class="copy-right">
+                ©2026 knot.design
+            </p>
+        </div>
+
+        <a href="#hdr" class="to-top">
+            <img class="to-top-btn" src="./images/to-top-btn.svg" alt="ページトップに戻る">
+            <img class="to-top-txt" src="./images/to-top-txt.svg" alt="">
+        </a>       
+    </footer>
+</body>
+</html>

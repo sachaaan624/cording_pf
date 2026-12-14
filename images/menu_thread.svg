@@ -1,0 +1,19 @@
+<svg width="390" height="97" viewBox="0 0 390 97" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.5" filter="url(#filter0_f_438_7094)">
+<g clip-path="url(#clip0_438_7094)">
+<path d="M0.777344 37.0887C78.4666 -18.3492 137.288 119.137 196.11 57.0464C254.932 -5.04406 283.788 -10.5878 389.224 47.0676" stroke-width="1.4" stroke-linecap="round" stroke="#C9AD73"/>
+<path d="M0.777344 59.2636C89.5651 9.36946 126.19 134.659 206.099 77.0037C286.008 19.3483 317.084 7.15195 389.224 68.1336" stroke-width="0.8" stroke-linecap="round" stroke="#C9B58A"/>
+<path d="M0.777344 20.4571C95.1143 -29.437 117.311 75.895 217.197 37.0885C317.084 -1.71805 317.084 -7.26184 389.224 27.1097" stroke-width="0.7" stroke-linecap="round" stroke="#E0CCA0"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_438_7094" x="-4" y="-0.0410156" width="398" height="97" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_438_7094"/>
+</filter>
+<clipPath id="clip0_438_7094">
+<rect width="390" height="89" fill="white" transform="translate(0 3.95898)"/>
+</clipPath>
+</defs>
+</svg>
