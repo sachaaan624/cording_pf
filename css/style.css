@@ -178,6 +178,8 @@ main {
     min-width: 0;
     flex: 1;
     padding-block: 64px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px 0 rgba(0, 0, 0, 0.08);
 }
 
 .skills_category {
@@ -250,6 +252,8 @@ main {
     background-color: #FDFAF5;
     margin-inline: auto;
     padding-block: 24px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px 0 rgba(0, 0, 0, 0.08);
 }
 
 .works-slide-btn {
